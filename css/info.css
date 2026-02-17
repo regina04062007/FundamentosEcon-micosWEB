@@ -1,0 +1,120 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(210, 198, 198);
+    margin: 50px;
+}
+header{
+    text-align: center;
+}
+header h2{
+    font-size: 30px;
+}
+nav{
+    position: static;
+}
+.opciones{
+    background-color: rgba(150, 83, 70, 0.795);
+    height: auto;
+    display: flex;
+    list-style: none;
+    border-radius: 15px;
+    justify-content: center;
+}
+section{
+    display: flex;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+h1{
+    text-align: center;
+}
+section h1{
+    font-size: 20px;
+    text-align: center;
+}
+.informacion{
+    justify-content: center;
+}
+.info{
+    margin-right: 15px;
+    margin-left: 15px;
+    text-align: justify;
+    width: 330px;
+    border: 3px solid #7c7474;
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+}
+.info img{
+    width: 90%;
+    height: 180px;
+    border-radius: 20px;
+    margin: 15px;
+    align-self: center;
+}
+.info p{
+    margin: 15px;
+}
+.info:hover{
+    background-color: rgb(198, 168, 148);
+}
+.despliegue{
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.4s ease, visibility 0.4s ease;
+}
+.info:hover .despliegue {
+    opacity: 1;
+    visibility: visible;
+}
+button{
+    margin-left: 60px;
+    margin-right: 60px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    font-size: 21px;
+    background-color: rgb(212, 162, 162);
+    transition-duration: 0.4s;
+}
+button:hover{
+    background-color: rgb(78, 47, 47);
+}
+a{
+    text-decoration: none;
+    color: rgb(72, 43, 43);
+    margin: 5px;
+}
+a:hover{
+    color: white;
+}
+.videos{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.videos .video{
+    width: 300px;
+    margin: 20px;
+    border: 1px solid #ccc;
+}
+.videos .video:hover{
+    border: 1px solid #777;
+}
+.videos .video .imgNombre{
+    padding: 15px;
+    text-align: center;
+    background-color: rgb(127, 210, 255);
+}
+.videos .video .imgNombre:hover{
+    background-color: rgb(40, 125, 170);
+}
+.videos .video img{
+    width: 300px;
+    height: 200px;
+}
+hr{
+    height: 3px;
+    background-color: black;
+    border: black;
+}
